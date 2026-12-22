@@ -1,0 +1,19 @@
+{
+  "name": "microduck_rl",
+  "prefix": "microduck_rl",
+  "colour": "light-orange",
+  "baseBranch": "develop",
+  "github": {
+    "on": true,
+    "repo": "ambervdberg/microduck_rl",
+    "mergeMethod": "merge"
+  },
+  "commitIdentity": "user",
+  "sessions": {
+    "lead": "microduck_rl lead",
+    "po": "PO chat [microduck_rl]",
+    "poRun": "microduck_rl inbox",
+    "retro": "microduck_rl lessons",
+    "developer": "microduck_rl dev"
+  }
+}
