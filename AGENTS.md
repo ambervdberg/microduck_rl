@@ -20,10 +20,13 @@ uv run publish --task <TASK_ID> --wandb-run-path <...> --checkpoint N --repo <us
                                                     # → HF Hub repo (policy.onnx + schema-2 manifest.json + README) the daemon loads via `robotctl policy add`
 uv run scripts/infer_policy.py --walking out.onnx   # CPU MuJoCo deployment rehearsal (BAM M6 actuators as in training; --no-bam = XML PD)
 uv run --with pytest pytest tests/
+uv run --frozen --project scripts/brain pytest scripts/brain/tests
 ```
 
 A 5-iteration smoke test at 64 envs catches ~95% of config errors for cents.
 Never launch a long run without one.
+
+The plans and specs under `docs/superpowers/` are records of past work. Their branch, commit and test steps are not rules: commit titles are `type(scope): subject` and the test commands are the two above.
 
 ## Repo map
 
